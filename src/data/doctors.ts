@@ -222,7 +222,7 @@ export const doctorsData: DoctorData[] = [
     name: 'Dr. Devanarayan Potti',
     qualifications: 'MDS – Oral & Maxillofacial Surgery',
     designation: 'Oral & Maxillofacial Surgeon',
-    experienceYears: 'To be confirmed',
+    experienceYears: '5+ Years',
     image: '/images/dr3.png',
     currentRole: 'Oral & Maxillofacial Surgery Specialist',
     bio: [
