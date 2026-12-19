@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/navigation';
+import Link from 'next/link';
 import { 
   ShieldCheck, 
   Sparkles, 
@@ -571,71 +571,369 @@ export default function HomePage() {
       </section>
 
       {/* =========================================================================
-          PATIENT TESTIMONIALS (Video Stories & Reviews)
-          ========================================================================= */}
-      <section className="space-y-8">
-        <SectionHeading
-          badge="Patient Stories"
-          title="Stories From Our Patients"
-          subtitle="Real, verified patient experiences from individuals and parents who transformed their smiles and oral health with us."
-        />
+    PATIENT TESTIMONIALS — VIDEO & INFINITE SCROLLING REVIEWS
+    ========================================================================= */}
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
-          {videoTestimonials.slice(0, 3).map((video) => (
-            <div
-              key={video.id}
-              className="rounded-3xl bg-white border border-[#EAE2DB] shadow-subtle overflow-hidden flex flex-col justify-between group hover:shadow-card transition-shadow"
-            >
-              <div
-                onClick={() => setActiveVideo(video)}
-                className="aspect-video relative overflow-hidden bg-[#573011] cursor-pointer"
-              >
-                <img
-                  src={video.thumbnailUrl}
-                  alt={video.patientName}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90"
-                />
-                <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
-                  <div className="w-12 h-12 rounded-full bg-white/90 text-[#573011] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
-                    <Play className="w-5 h-5 fill-[#573011] translate-x-0.5" />
-                  </div>
-                </div>
-                <div className="absolute bottom-2 right-2 px-2 py-0.5 rounded-md bg-black/70 text-white text-[10px] font-semibold">
-                  {video.duration}
-                </div>
-              </div>
+<section id="testimonials" className="space-y-8 scroll-mt-28">
 
-              <div className="p-5 space-y-3">
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-bold text-[#573011]">
-                    {video.treatment}
-                  </span>
-                  <div className="flex text-amber-500">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-                    ))}
-                  </div>
-                </div>
+  <SectionHeading
+    badge="Patient Stories"
+    title="Stories From Our Patients"
+    subtitle="Discover personal experiences and smile journeys from our patients."
+  />
 
-                <p className="text-xs text-[#343A36] italic line-clamp-3 leading-relaxed">
-                  "{video.quoteSnippet}"
-                </p>
+  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch pt-4">
 
-                <div className="pt-2 border-t border-[#EAE2DB] flex items-center justify-between text-xs">
-                  <span className="font-bold text-[#573011]">{video.patientName}</span>
-                  <button
-                    type="button"
-                    onClick={() => setActiveVideo(video)}
-                    className="text-[#573011] font-semibold hover:underline"
-                  >
-                    Watch Story →
-                  </button>
-                </div>
-              </div>
+    {/* LEFT SIDE — FIXED VIDEO TESTIMONIAL */}
+
+    <div className="lg:col-span-4 min-w-0">
+
+      {videoTestimonials.slice(0, 1).map((video) => (
+
+        <article
+          key={video.id}
+          className="h-full rounded-3xl bg-white border border-[#EAE2DB] shadow-subtle overflow-hidden flex flex-col group"
+        >
+
+          {/* Video Thumbnail */}
+
+          <button
+            type="button"
+            onClick={() => setActiveVideo(video)}
+            aria-label={`Watch ${video.patientName}'s story`}
+            className="relative w-full aspect-[16/10] overflow-hidden bg-[#573011] cursor-pointer"
+          >
+
+            <img
+              src={video.thumbnailUrl}
+              alt={video.patientName}
+              className="w-full h-full object-cover object-[center_35%] group-hover:scale-105 transition-transform duration-500"
+            />
+
+            {/* Video Overlay */}
+
+            <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
+
+              <span className="w-14 h-14 rounded-full bg-white/95 text-[#573011] flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+
+                <Play className="w-6 h-6 fill-current translate-x-0.5" />
+
+              </span>
+
             </div>
-          ))}
+
+            {/* Instagram Label */}
+
+            <span className="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-black/70 text-white text-[10px] font-semibold">
+
+              Instagram Reel
+
+            </span>
+
+          </button>
+
+          {/* Video Information */}
+
+          <div className="p-5 sm:p-6 flex flex-col flex-1 justify-between gap-4">
+
+            <div className="space-y-3">
+
+              <span className="inline-block text-[10px] uppercase tracking-widest font-bold text-[#573011] bg-[#F5EDE6] px-3 py-1 rounded-full">
+
+                Featured Patient Story
+
+              </span>
+
+              <h3 className="font-heading text-lg font-bold text-[#573011]">
+
+                {video.patientName}
+
+              </h3>
+
+              <p className="text-xs sm:text-sm text-[#343A36] leading-relaxed">
+
+                Watch our patient&apos;s personal experience
+                at Glory Speciality Dental Care.
+
+              </p>
+
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setActiveVideo(video)}
+              className="w-full pt-4 border-t border-[#EAE2DB] flex items-center justify-between text-[#573011] text-sm font-bold hover:opacity-80"
+            >
+
+              Watch Patient Story
+
+              <ArrowRight className="w-4 h-4" />
+
+            </button>
+
+          </div>
+
+        </article>
+
+      ))}
+
+    </div>
+
+    {/* RIGHT SIDE — INFINITE SCROLLING REVIEWS */}
+
+    <div className="lg:col-span-8 min-w-0 flex flex-col justify-center gap-5">
+
+      {/* Reviews Heading */}
+
+      <div>
+
+        <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#747B76]">
+
+          Patient Experiences
+
+        </span>
+
+        <h3 className="font-heading text-xl sm:text-2xl font-bold text-[#573011]">
+
+          What Our Patients Say
+
+        </h3>
+
+      </div>
+
+      {/* Infinite Review Carousel */}
+
+      {textTestimonials.length > 0 && (
+
+        <div
+          className="glory-review-carousel relative overflow-hidden w-full py-2"
+          tabIndex={0}
+          aria-label="Scrolling patient reviews. Focus to pause."
+        >
+
+          {/* Scrolling Track */}
+
+          <div className="glory-review-track flex w-max items-stretch">
+
+            {/* Duplicate Reviews for Infinite Loop */}
+
+            {[0, 1].map((copy) => (
+
+              <div
+                key={copy}
+                aria-hidden={copy === 1}
+                className="flex shrink-0 items-stretch gap-4 pr-4"
+              >
+
+                {textTestimonials.map((review) => (
+
+                  <article
+                    key={`${copy}-${review.id}`}
+                    className="w-[280px] sm:w-[310px] lg:w-[340px] shrink-0 min-h-[300px] rounded-3xl bg-white border border-[#EAE2DB] shadow-subtle p-5 sm:p-6 flex flex-col justify-between"
+                  >
+
+                    {/* Review Content */}
+
+                    <div className="space-y-4">
+
+                      {/* Star Rating and Verification */}
+
+                      <div className="flex items-center justify-between gap-2">
+
+                        <div
+                          className="flex gap-0.5"
+                          aria-label={`${review.rating} out of 5 stars`}
+                        >
+
+                          {Array.from(
+                            { length: 5 },
+                            (_, index) => (
+
+                              <Star
+                                key={index}
+                                className={`w-4 h-4 ${
+                                  index < review.rating
+                                    ? 'fill-amber-400 text-amber-400'
+                                    : 'fill-gray-200 text-gray-200'
+                                }`}
+                              />
+
+                            )
+                          )}
+
+                        </div>
+
+                        {review.verified && (
+
+                          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#F5EDE6] text-[#573011] text-[10px] font-semibold">
+
+                            <ShieldCheck className="w-3.5 h-3.5" />
+
+                            Verified
+
+                          </span>
+
+                        )}
+
+                      </div>
+
+                      {/* Quotation Mark */}
+
+                      <div
+                        aria-hidden="true"
+                        className="font-serif text-5xl text-[#D5BCA8] leading-none h-8"
+                      >
+
+                        &ldquo;
+
+                      </div>
+
+                      {/* Review Text */}
+
+                      <p className="text-xs sm:text-sm text-[#343A36] leading-relaxed italic">
+
+                        {review.review}
+
+                      </p>
+
+                    </div>
+
+                    {/* Patient Information */}
+
+                    <div className="pt-4 mt-5 border-t border-[#EAE2DB]">
+
+                      <div className="flex items-center gap-3">
+
+                        {/* Patient Avatar */}
+
+                        <div className="w-10 h-10 shrink-0 rounded-full bg-[#F5EDE6] text-[#573011] flex items-center justify-center font-bold text-sm">
+
+                          {review.patientName
+                            .split(' ')
+                            .filter(Boolean)
+                            .slice(0, 2)
+                            .map((name) => name.charAt(0))
+                            .join('')}
+
+                        </div>
+
+                        {/* Patient Name and Location */}
+
+                        <div className="min-w-0">
+
+                          <h4 className="font-heading text-xs sm:text-sm font-bold text-[#573011]">
+
+                            {review.patientName}
+
+                          </h4>
+
+                          <p className="text-[10px] text-[#747B76] mt-0.5">
+
+                            {review.location}
+
+                          </p>
+
+                        </div>
+
+                      </div>
+
+                      {/* Treatment Information */}
+
+                      {review.treatment && (
+
+                        <p className="mt-3 text-[10px] font-semibold text-[#573011]">
+
+                          {review.treatment}
+
+                        </p>
+
+                      )}
+
+                    </div>
+
+                  </article>
+
+                ))}
+
+              </div>
+
+            ))}
+
+          </div>
+
         </div>
-      </section>
+
+      )}
+
+      {/* View All Reviews */}
+
+      <div className="flex justify-end">
+
+        <a
+          href="/testimonials"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[#573011] hover:underline"
+        >
+
+          View All Patient Reviews
+
+          <ArrowRight className="w-4 h-4" />
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  {/* ==================================================
+      INFINITE ROLLER-COASTER ANIMATION
+      ================================================== */}
+
+  <style jsx global>{`
+
+    @keyframes gloryReviewScroll {
+
+      from {
+        transform: translateX(0);
+      }
+
+      to {
+        transform: translateX(-50%);
+      }
+
+    }
+
+    .glory-review-track {
+      animation: gloryReviewScroll 15s linear infinite;
+      will-change: transform;
+    }
+
+    .glory-review-carousel:hover .glory-review-track,
+    .glory-review-carousel:focus-within .glory-review-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .glory-review-track {
+        animation: none;
+        will-change: auto;
+      }
+
+      .glory-review-carousel {
+        overflow-x: auto;
+      }
+
+      .glory-review-track > div[aria-hidden="true"] {
+        display: none;
+      }
+
+    }
+
+  `}</style>
+
+</section>
 
       {/* =========================================================================
           CHARGES & PACKAGES PREVIEW
