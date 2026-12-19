@@ -17,48 +17,42 @@ export interface DoctorData {
 
 export const doctorsData: DoctorData[] = [
   {
-    slug: 'dr-jithu-joseph',
-    name: 'Dr. Jithu Joseph',
-    qualifications: 'MDS – Conservative Dentistry & Endodontics',
-    designation: 'Consultant Endodontist',
-    experienceYears: '13+ Years',
-    image: '/images/dr.png',
-    currentRole: 'Consultant Endodontist, KIMS, Trivandrum & Glory Speciality Dental Care',
+    slug: 'dr-jiline-mary-sabu',
+    name: 'Dr. Jiline Mary Sabu',
+    qualifications: 'MDS- Paediatric Dentistry & Interceptive Orthodontics',
+    designation: 'Specialist in Paediatric Dentistry & Interceptive Orthodontics | Managing Director',
+    experienceYears: '12+ Years',
+    image: '/images/dr2.png',
+    currentRole: 'Managing Director, Glory Speciality Dental Care',
     bio: [
-      'Dr. Jithu Joseph is a specialist in Conservative Dentistry and Endodontics, with more than 13 years of clinical experience. He is currently a Consultant Endodontist at KIMS, Trivandrum, and has extensive experience in the diagnosis and management of complex dental conditions, particularly those involving the dental pulp and root canal system.',
-      'His clinical approach focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care. His experience enables him to manage routine as well as challenging endodontic cases with a strong emphasis on predictable, long-term outcomes.'
+      'Dr. Jiline Mary Sabu is the Managing Director of Glory Speciality Dental Care, with more than 12 years of clinical experience.',
+      'Her areas of specialisation include paediatric dentistry and interceptive orthodontics, focusing on children’s oral health, dental development, and early identification and management of developing orthodontic concerns.'
     ],
     areasOfExpertise: [
-      'Advanced Root Canal Therapy & Re-treatment',
-      'Microscope-Assisted Conservative Dentistry',
-      'Preservation of Natural Dentition',
-      'Diagnosis & Management of Complex Pulp Conditions',
-      'Biomimetic Restorations, Inlays & Onlays'
+      'Paediatric Dentistry',
+      'Interceptive Orthodontics',
+      'Child Dental Development',
+      'Preventive Dental Care for Children',
+      'Early Orthodontic Assessment'
     ],
     qualificationsAndCertifications: [
-      'Master of Dental Surgery (MDS) – Conservative Dentistry & Endodontics',
-      'Consultant Endodontist at KIMS, Trivandrum',
-      'Advanced Endodontic Techniques & Rotary Instrumentation',
-      '13+ Years of Specialized Hospital & Private Clinical Practice'
+      'Master of Dental Surgery (MDS)',
+      'More than 12 years of clinical experience',
+      'Managing Director, Glory Speciality Dental Care'
     ],
     clinicalAffiliations: [
-      'Consultant Endodontist, KIMS, Trivandrum',
-      'Dental Council of India (DCI)',
-      'Indian Dental Association (IDA)',
-      'Indian Endodontic Society (IES)'
+      'Glory Speciality Dental Care'
     ],
-    treatedCasesCount: '10,000+',
-    quote: 'Our clinical philosophy focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care for predictable, long-term outcomes.',
+    treatedCasesCount: 'Not specified',
+    quote: 'Dedicated to building healthy smiles from childhood through preventive dental care and early orthodontic guidance.',
     relatedServiceSlugs: [
-      'root-canal-conservative-dentistry',
-      'preventive-general-dentistry',
-      'cosmetic-aesthetic-dentistry',
       'paediatric-preventive-dentistry',
+      'interceptive-myofunctional-therapy',
       'orthodontics-braces-aligners',
-      'dental-implants-laser-dentistry'
+      'preventive-general-dentistry'
     ]
   },
-  {
+   {
     slug: 'dr-augustine',
     name: 'Dr. Augustine',
     qualifications: 'MDS – Prosthodontics & Crown Bridge',
@@ -138,6 +132,48 @@ export const doctorsData: DoctorData[] = [
       'orthodontics-braces-aligners',
       'interceptive-myofunctional-therapy',
       'cosmetic-aesthetic-dentistry'
+    ]
+  },
+  {
+    slug: 'dr-jithu-joseph',
+    name: 'Dr. Jithu Joseph',
+    qualifications: 'MDS – Conservative Dentistry & Endodontics',
+    designation: 'Consultant Endodontist',
+    experienceYears: '13+ Years',
+    image: '/images/dr.png',
+    currentRole: 'Consultant Endodontist, KIMS, Trivandrum & Glory Speciality Dental Care',
+    bio: [
+      'Dr. Jithu Joseph is a specialist in Conservative Dentistry and Endodontics, with more than 13 years of clinical experience. He is currently a Consultant Endodontist at KIMS, Trivandrum, and has extensive experience in the diagnosis and management of complex dental conditions, particularly those involving the dental pulp and root canal system.',
+      'His clinical approach focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care. His experience enables him to manage routine as well as challenging endodontic cases with a strong emphasis on predictable, long-term outcomes.'
+    ],
+    areasOfExpertise: [
+      'Advanced Root Canal Therapy & Re-treatment',
+      'Microscope-Assisted Conservative Dentistry',
+      'Preservation of Natural Dentition',
+      'Diagnosis & Management of Complex Pulp Conditions',
+      'Biomimetic Restorations, Inlays & Onlays'
+    ],
+    qualificationsAndCertifications: [
+      'Master of Dental Surgery (MDS) – Conservative Dentistry & Endodontics',
+      'Consultant Endodontist at KIMS, Trivandrum',
+      'Advanced Endodontic Techniques & Rotary Instrumentation',
+      '13+ Years of Specialized Hospital & Private Clinical Practice'
+    ],
+    clinicalAffiliations: [
+      'Consultant Endodontist, KIMS, Trivandrum',
+      'Dental Council of India (DCI)',
+      'Indian Dental Association (IDA)',
+      'Indian Endodontic Society (IES)'
+    ],
+    treatedCasesCount: '10,000+',
+    quote: 'Our clinical philosophy focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care for predictable, long-term outcomes.',
+    relatedServiceSlugs: [
+      'root-canal-conservative-dentistry',
+      'preventive-general-dentistry',
+      'cosmetic-aesthetic-dentistry',
+      'paediatric-preventive-dentistry',
+      'orthodontics-braces-aligners',
+      'dental-implants-laser-dentistry'
     ]
   },
   {
@@ -249,41 +285,6 @@ export const doctorsData: DoctorData[] = [
       'preventive-general-dentistry'
     ]
   },
-  {
-    slug: 'dr-jiline-mary-sabu',
-    name: 'Dr. Jiline Mary Sabu',
-    qualifications: 'MDS – Specialty to be confirmed',
-    designation: 'Specialist in Paediatric Dentistry & Interceptive Orthodontics | Managing Director',
-    experienceYears: '12+ Years',
-    image: '/images/dr2.png',
-    currentRole: 'Managing Director, Glory Speciality Dental Care',
-    bio: [
-      'Dr. Jiline Mary Sabu is the Managing Director of Glory Speciality Dental Care, with more than 12 years of clinical experience.',
-      'Her areas of specialisation include paediatric dentistry and interceptive orthodontics, focusing on children’s oral health, dental development, and early identification and management of developing orthodontic concerns.'
-    ],
-    areasOfExpertise: [
-      'Paediatric Dentistry',
-      'Interceptive Orthodontics',
-      'Child Dental Development',
-      'Preventive Dental Care for Children',
-      'Early Orthodontic Assessment'
-    ],
-    qualificationsAndCertifications: [
-      'Master of Dental Surgery (MDS) – Specialty to be confirmed',
-      'More than 12 years of clinical experience',
-      'Managing Director, Glory Speciality Dental Care'
-    ],
-    clinicalAffiliations: [
-      'Glory Speciality Dental Care'
-    ],
-    treatedCasesCount: 'Not specified',
-    quote: 'Dedicated to building healthy smiles from childhood through preventive dental care and early orthodontic guidance.',
-    relatedServiceSlugs: [
-      'paediatric-preventive-dentistry',
-      'interceptive-myofunctional-therapy',
-      'orthodontics-braces-aligners',
-      'preventive-general-dentistry'
-    ]
-  },
+  
 
 ];
