@@ -215,7 +215,7 @@ export default function HomePage() {
             <div className="rounded-[28px] p-1 border-2 border-[#573011] bg-white shadow-card overflow-hidden max-w-[420px] w-full">
               <div className="rounded-[22px] overflow-hidden aspect-[4/3] sm:aspect-[1.35/1] bg-[#F5EDE6]">
                 <img
-                  src="/images/dr-jithu-joseph.jpg"
+                  src="/images/hero-clinic-chair-hd.jpg"  
                   alt="Dr. Jithu Joseph, MDS - Consultant Endodontist at Glory Speciality Dental Care"
                   className="w-full h-full object-cover object-top"
                 />

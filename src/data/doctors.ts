@@ -22,7 +22,7 @@ export const doctorsData: DoctorData[] = [
     qualifications: 'MDS – Conservative Dentistry & Endodontics',
     designation: 'Consultant Endodontist',
     experienceYears: '13+ Years',
-    image: '/images/dr-jithu-joseph.jpg',
+    image: '/images/dr.png',
     currentRole: 'Consultant Endodontist, KIMS, Trivandrum & Glory Speciality Dental Care',
     bio: [
       'Dr. Jithu Joseph is a specialist in Conservative Dentistry and Endodontics, with more than 13 years of clinical experience. He is currently a Consultant Endodontist at KIMS, Trivandrum, and has extensive experience in the diagnosis and management of complex dental conditions, particularly those involving the dental pulp and root canal system.',
@@ -104,7 +104,7 @@ export const doctorsData: DoctorData[] = [
     qualifications: 'MDS – Orthodontics',
     designation: 'Consultant Orthodontist | Certified Invisalign® Provider',
     experienceYears: '14+ Years',
-    image: '/images/dr-madav-chandran.jpg',
+    image: '/images/drM.png', 
     currentRole: 'Associate Professor at Pushpagiri Dental College & Consultant Orthodontist, Glory Speciality Dental Care',
     bio: [
       'Dr. Madav Chandran is a specialist in Orthodontics with more than 14 years of clinical experience. He is a Certified Invisalign® Provider and currently serves as an Associate Professor at Pushpagiri Dental College.',
@@ -146,7 +146,7 @@ export const doctorsData: DoctorData[] = [
     qualifications: 'MDS – Periodontics',
     designation: 'Consultant Periodontist | Specialist in Periodontics, Laser Dentistry & Implantology',
     experienceYears: '13+ Years',
-    image: '/images/dr-dixit-raj.jpg',
+    image: '/images/dr dixit.png',
     currentRole: 'Consultant at KIMS, Trivandrum & Glory Speciality Dental Care',
     bio: [
       'Dr. Dixit Raj is a specialist in Periodontics with more than 13 years of clinical experience. He is currently a Consultant at KIMS, Trivandrum, and has developed extensive expertise in the diagnosis and management of gum and periodontal conditions.',
@@ -183,5 +183,107 @@ export const doctorsData: DoctorData[] = [
       'oral-minor-surgical-procedures',
       'preventive-general-dentistry'
     ]
-  }
+  },
+  {
+    slug: 'dr-asha-k-s',
+    name: 'Dr. Asha K S',
+    qualifications: 'Qualification to be confirmed',
+    designation: 'Associate Dentist',
+    experienceYears: '6+ Years',
+    image: '/images/dr1.png',
+    currentRole: 'Associate Dentist, Glory Speciality Dental Care',
+    bio: [
+      'Dr. Asha K S is an Associate Dentist at Glory Speciality Dental Care with more than 6 years of clinical experience.',
+      'Her areas of clinical interest include comprehensive oral care and adhesive dentistry, with a focus on providing personalised dental treatment and maintaining long-term oral health.'
+    ],
+    areasOfExpertise: [
+      'Comprehensive Oral Care',
+      'Adhesive Dentistry',
+      'General Dental Care',
+      'Patient-Centred Treatment Planning'
+    ],
+    qualificationsAndCertifications: [
+      'Professional dental qualification to be confirmed',
+      'More than 6 years of clinical experience'
+    ],
+    clinicalAffiliations: [
+      'Glory Speciality Dental Care'
+    ],
+    treatedCasesCount: 'Not specified',
+    quote: 'Focused on comprehensive oral care, adhesive dentistry, and personalised treatment for every patient.',
+    relatedServiceSlugs: [
+      'preventive-general-dentistry',
+      'root-canal-conservative-dentistry',
+      'cosmetic-aesthetic-dentistry'
+    ]
+  },
+  {
+    slug: 'dr-devanarayan-potti',
+    name: 'Dr. Devanarayan Potti',
+    qualifications: 'MDS – Oral & Maxillofacial Surgery',
+    designation: 'Oral & Maxillofacial Surgeon',
+    experienceYears: 'To be confirmed',
+    image: '/images/dr3.png',
+    currentRole: 'Oral & Maxillofacial Surgery Specialist',
+    bio: [
+      'Dr. Devanarayan Potti is an MDS-qualified specialist in Oral and Maxillofacial Surgery.',
+      'His areas of specialisation include difficult dental extractions, impacted teeth management, and oral surgical procedures. His clinical focus includes managing complex surgical cases and providing appropriate treatment based on individual patient needs.'
+    ],
+    areasOfExpertise: [
+      'Difficult Dental Extractions',
+      'Impacted Tooth Management',
+      'Oral & Maxillofacial Surgery',
+      'Complex Dental Surgical Procedures'
+    ],
+    qualificationsAndCertifications: [
+      'Master of Dental Surgery (MDS) – Oral & Maxillofacial Surgery'
+    ],
+    clinicalAffiliations: [
+      'Glory Speciality Dental Care'
+    ],
+    treatedCasesCount: 'Not specified',
+    quote: 'Focused on managing complex dental extractions and oral surgical conditions with precision and patient-centred care.',
+    relatedServiceSlugs: [
+      'oral-minor-surgical-procedures',
+      'dental-implants-laser-dentistry',
+      'preventive-general-dentistry'
+    ]
+  },
+  {
+    slug: 'dr-jiline-mary-sabu',
+    name: 'Dr. Jiline Mary Sabu',
+    qualifications: 'MDS – Specialty to be confirmed',
+    designation: 'Specialist in Paediatric Dentistry & Interceptive Orthodontics | Managing Director',
+    experienceYears: '12+ Years',
+    image: '/images/dr2.png',
+    currentRole: 'Managing Director, Glory Speciality Dental Care',
+    bio: [
+      'Dr. Jiline Mary Sabu is the Managing Director of Glory Speciality Dental Care, with more than 12 years of clinical experience.',
+      'Her areas of specialisation include paediatric dentistry and interceptive orthodontics, focusing on children’s oral health, dental development, and early identification and management of developing orthodontic concerns.'
+    ],
+    areasOfExpertise: [
+      'Paediatric Dentistry',
+      'Interceptive Orthodontics',
+      'Child Dental Development',
+      'Preventive Dental Care for Children',
+      'Early Orthodontic Assessment'
+    ],
+    qualificationsAndCertifications: [
+      'Master of Dental Surgery (MDS) – Specialty to be confirmed',
+      'More than 12 years of clinical experience',
+      'Managing Director, Glory Speciality Dental Care'
+    ],
+    clinicalAffiliations: [
+      'Glory Speciality Dental Care'
+    ],
+    treatedCasesCount: 'Not specified',
+    quote: 'Dedicated to building healthy smiles from childhood through preventive dental care and early orthodontic guidance.',
+    relatedServiceSlugs: [
+      'paediatric-preventive-dentistry',
+      'interceptive-myofunctional-therapy',
+      'orthodontics-braces-aligners',
+      'preventive-general-dentistry'
+    ]
+  },
+
 ];

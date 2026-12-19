@@ -16,19 +16,24 @@ export interface TreatmentPackage {
   recommendedFor: string;
 }
 
+
 export const priceList: PriceItem[] = [
-  { treatment: 'Specialist Consultation', startingPrice: 'Rs. 500', priceValue: 500, notes: 'Includes clinical examination & treatment plan', category: 'Diagnostic & Preventive' },
+  { treatment: 'Specialist Consultation', startingPrice: 'Rs. 300', priceValue: 300, notes: 'Includes clinical examination & treatment plan', category: 'Diagnostic & Preventive' },
   { treatment: 'Comprehensive Oral Examination', startingPrice: 'Rs. 800', priceValue: 800, notes: 'Includes 3D intraoral digital camera photography', category: 'Diagnostic & Preventive' },
-  { treatment: 'Digital X-rays (RVG / OPG)', startingPrice: 'Rs. 400', priceValue: 400, notes: 'Per tooth RVG or full mouth panoramic OPG', category: 'Diagnostic & Preventive' },
-  { treatment: 'Ultrasonic Scaling & Polishing', startingPrice: 'Rs. 1,500', priceValue: 1500, notes: 'Complete supra & subgingival plaque removal', category: 'Diagnostic & Preventive' },
+  { treatment: 'Digital X-rays (RVG / OPG)', startingPrice: 'Rs. 300', priceValue: 300, notes: 'Per tooth RVG or full mouth panoramic OPG', category: 'Diagnostic & Preventive' },
+  { treatment: 'Ultrasonic Scaling & Polishing', startingPrice: 'Rs. 800–1,500', priceValue: 800, notes: 'Complete supra & subgingival plaque removal', category: 'Diagnostic & Preventive' },
   { treatment: 'Swiss EMS Guided Biofilm Therapy (GBT)', startingPrice: 'Rs. 2,800', priceValue: 2800, notes: 'Painless warm-water erythritol biofilm removal', category: 'Diagnostic & Preventive' },
-  { treatment: 'Biomimetic Composite Restoration', startingPrice: 'Rs. 1,800', priceValue: 1800, notes: 'Per tooth, polychromatic shade-matched resin', category: 'Restorative & Endodontics' },
+  { treatment: 'Biomimetic Composite Restoration', startingPrice: 'Rs. 1,200–1,500', priceValue: 1200, notes: 'Per tooth, polychromatic shade-matched resin', category: 'Restorative & Endodontics' },
+  { treatment: 'GIC Filling', startingPrice: 'Rs. 900–1,200', priceValue: 900, notes: 'Glass ionomer cement filling', category: 'Restorative & Endodontics' },
+  { treatment: 'Temporary Filling', startingPrice: 'Rs. 450', priceValue: 450, notes: 'Temporary dental restoration', category: 'Restorative & Endodontics' },
+
   { treatment: 'Microscope Root Canal Treatment (Anterior)', startingPrice: 'Rs. 4,500', priceValue: 4500, notes: 'Under high-magnification operating microscope', category: 'Restorative & Endodontics' },
   { treatment: 'Microscope Root Canal Treatment (Posterior Molar)', startingPrice: 'Rs. 6,500', priceValue: 6500, notes: 'Rotary NiTi & 3D bioceramic hydraulic obturation', category: 'Restorative & Endodontics' },
   { treatment: 'Endodontic Re-Treatment (Failed Root Canal)', startingPrice: 'Rs. 8,000', priceValue: 8000, notes: 'Removal of old obturation & ultrasonic disinfection', category: 'Restorative & Endodontics' },
   { treatment: 'Monolithic Zirconia Dental Crown', startingPrice: 'Rs. 9,500', priceValue: 9500, notes: 'CAD/CAM precision milled, 15-year warranty', category: 'Restorative & Endodontics' },
   { treatment: 'E.max Lithium Disilicate Ceramic Crown', startingPrice: 'Rs. 11,000', priceValue: 11000, notes: 'High aesthetic translucency for anterior teeth', category: 'Restorative & Endodontics' },
   { treatment: 'Dental Bridge (per unit)', startingPrice: 'Rs. 7,500', priceValue: 7500, notes: 'Metal-free aesthetic ceramic or zirconia', category: 'Restorative & Endodontics' },
+
   { treatment: 'Dental Implant (Straumann / Nobel Biocare)', startingPrice: 'Rs. 28,000', priceValue: 28000, notes: 'Includes premium titanium fixture & surgical placement', category: 'Implants & Surgery' },
   { treatment: 'Implant Abutment + CAD/CAM Crown', startingPrice: 'Rs. 14,000', priceValue: 14000, notes: 'Custom titanium abutment and screw-retained crown', category: 'Implants & Surgery' },
   { treatment: 'Orthodontic Braces (Self-Ligating Ceramic)', startingPrice: 'Rs. 42,000', priceValue: 42000, notes: 'Discreet low-friction aesthetic brackets', category: 'Orthodontics' },
@@ -39,12 +44,23 @@ export const priceList: PriceItem[] = [
   { treatment: 'Pit & Fissure Sealants (Child Molar)', startingPrice: 'Rs. 900', priceValue: 900, notes: 'Protects erupting permanent molars from decay', category: 'Paediatric & Growth' },
   { treatment: 'Interceptive Orthodontics / Palatal Expansion', startingPrice: 'Rs. 16,000', priceValue: 16000, notes: 'Custom expander to guide jaw development', category: 'Paediatric & Growth' },
   { treatment: 'Orofacial Myofunctional Therapy', startingPrice: 'Rs. 12,000', priceValue: 12000, notes: 'Trainer appliance + breathing habit retraining', category: 'Paediatric & Growth' },
+
   { treatment: 'Diode Laser Periodontal Pocket Decontamination', startingPrice: 'Rs. 4,000', priceValue: 4000, notes: 'Full-mouth bacterial eradication without surgery', category: 'Diagnostic & Preventive' },
-  { treatment: 'Periodontal Flap Surgery (per quadrant)', startingPrice: 'Rs. 6,000', priceValue: 6000, notes: 'Deep regenerative bone grafting access', category: 'Diagnostic & Preventive' },
-  { treatment: 'Simple Dental Extraction', startingPrice: 'Rs. 1,200', priceValue: 1200, notes: 'Atraumatic forceps extraction with local anesthesia', category: 'Implants & Surgery' },
-  { treatment: 'Surgical Extraction (Impacted Wisdom Tooth)', startingPrice: 'Rs. 5,000', priceValue: 5000, notes: 'Piezosurgery minimally traumatic extraction with PRF', category: 'Implants & Surgery' },
-  { treatment: 'Painless Laser Frenectomy', startingPrice: 'Rs. 4,500', priceValue: 4500, notes: 'Soft-tissue diode laser, suture-less, fast healing', category: 'Implants & Surgery' }
+  { treatment: 'Periodontal Flap Surgery (per quadrant)', startingPrice: 'Rs. 4,000', priceValue: 4000, notes: 'Normal periodontal flap surgery per quadrant', category: 'Diagnostic & Preventive' },
+  { treatment: 'Laser Flap Surgery (per quadrant)', startingPrice: 'Rs. 5,500', priceValue: 5500, notes: 'Laser periodontal flap surgery per quadrant', category: 'Diagnostic & Preventive' },
+  { treatment: 'Deep Scaling (per quadrant)', startingPrice: 'Rs. 1,000–1,200', priceValue: 1000, notes: 'Deep periodontal scaling per quadrant', category: 'Diagnostic & Preventive' },
+  { treatment: 'Painless Laser Frenectomy', startingPrice: 'Rs. 7,500–8,500', priceValue: 7500, notes: 'Soft-tissue diode laser frenectomy', category: 'Implants & Surgery' },
+  { treatment: 'Gingivectomy', startingPrice: 'Rs. 8,000–9,000', priceValue: 8000, notes: 'Gingivectomy procedure', category: 'Diagnostic & Preventive' },
+  { treatment: 'Laser Crown Lengthening', startingPrice: 'Rs. 3,000', priceValue: 3000, notes: 'Laser-assisted crown lengthening', category: 'Diagnostic & Preventive' },
+
+  { treatment: 'Simple Dental Extraction', startingPrice: 'Rs. 600–800', priceValue: 600, notes: 'Normal dental extraction', category: 'Implants & Surgery' },
+  { treatment: 'Firm Extraction', startingPrice: 'Rs. 900–1,000', priceValue: 900, notes: 'Extraction category as specified by the clinic', category: 'Implants & Surgery' },
+  { treatment: 'Upper 8 Extraction', startingPrice: 'Rs. 1,200–1,500', priceValue: 1200, notes: 'Upper third molar extraction', category: 'Implants & Surgery' },
+  { treatment: 'Surgical Extraction (Impacted Wisdom Tooth)', startingPrice: 'Rs. 3,500–5,000', priceValue: 3500, notes: 'Surgical dental extraction', category: 'Implants & Surgery' },
+  { treatment: 'Orthodontic Extraction', startingPrice: 'Rs. 800', priceValue: 800, notes: 'Extraction associated with orthodontic treatment', category: 'Implants & Surgery' },
+  { treatment: 'Surgeon 8 Extraction', startingPrice: 'Rs. 1,500–2,000', priceValue: 1500, notes: 'Clinic terminology retained; confirm exact treatment name', category: 'Implants & Surgery' }
 ];
+
 
 export const treatmentPackages: TreatmentPackage[] = [
   {
