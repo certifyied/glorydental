@@ -17,6 +17,48 @@ export interface DoctorData {
 
 export const doctorsData: DoctorData[] = [
   {
+    slug: 'dr-jithu-joseph',
+    name: 'Dr. Jithu Joseph',
+    qualifications: 'MDS – Conservative Dentistry & Endodontics',
+    designation: 'Managing Director, Consultant Endodontist',
+    experienceYears: '13+ Years',
+    image: '/images/dr.png',
+    currentRole: 'Managing Director, Consultant Endodontist, KIMS, Trivandrum & Glory Speciality Dental Care',
+    bio: [
+      'Dr. Jithu Joseph is a specialist in Conservative Dentistry and Endodontics, with more than 13 years of clinical experience. He is currently a Consultant Endodontist at KIMS, Trivandrum, and has extensive experience in the diagnosis and management of complex dental conditions, particularly those involving the dental pulp and root canal system.',
+      'His clinical approach focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care. His experience enables him to manage routine as well as challenging endodontic cases with a strong emphasis on predictable, long-term outcomes.'
+    ],
+    areasOfExpertise: [
+      'Advanced Root Canal Therapy & Re-treatment',
+      'Microscope-Assisted Conservative Dentistry',
+      'Preservation of Natural Dentition',
+      'Diagnosis & Management of Complex Pulp Conditions',
+      'Biomimetic Restorations, Inlays & Onlays'
+    ],
+    qualificationsAndCertifications: [
+      'Master of Dental Surgery (MDS) – Conservative Dentistry & Endodontics',
+      'Consultant Endodontist at KIMS, Trivandrum',
+      'Advanced Endodontic Techniques & Rotary Instrumentation',
+      '13+ Years of Specialized Hospital & Private Clinical Practice'
+    ],
+    clinicalAffiliations: [
+      'Consultant Endodontist, KIMS, Trivandrum',
+      'Dental Council of India (DCI)',
+      'Indian Dental Association (IDA)',
+      'Indian Endodontic Society (IES)'
+    ],
+    treatedCasesCount: '10,000+',
+    quote: 'Our clinical philosophy focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care for predictable, long-term outcomes.',
+    relatedServiceSlugs: [
+      'root-canal-conservative-dentistry',
+      'preventive-general-dentistry',
+      'cosmetic-aesthetic-dentistry',
+      'paediatric-preventive-dentistry',
+      'orthodontics-braces-aligners',
+      'dental-implants-laser-dentistry'
+    ]
+  },
+  {
     slug: 'dr-jiline-mary-sabu',
     name: 'Dr. Jiline Mary Sabu',
     qualifications: 'MDS- Paediatric Dentistry & Interceptive Orthodontics',
@@ -135,48 +177,6 @@ export const doctorsData: DoctorData[] = [
     ]
   },
   {
-    slug: 'dr-jithu-joseph',
-    name: 'Dr. Jithu Joseph',
-    qualifications: 'MDS – Conservative Dentistry & Endodontics',
-    designation: 'Consultant Endodontist',
-    experienceYears: '13+ Years',
-    image: '/images/dr.png',
-    currentRole: 'Consultant Endodontist, KIMS, Trivandrum & Glory Speciality Dental Care',
-    bio: [
-      'Dr. Jithu Joseph is a specialist in Conservative Dentistry and Endodontics, with more than 13 years of clinical experience. He is currently a Consultant Endodontist at KIMS, Trivandrum, and has extensive experience in the diagnosis and management of complex dental conditions, particularly those involving the dental pulp and root canal system.',
-      'His clinical approach focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care. His experience enables him to manage routine as well as challenging endodontic cases with a strong emphasis on predictable, long-term outcomes.'
-    ],
-    areasOfExpertise: [
-      'Advanced Root Canal Therapy & Re-treatment',
-      'Microscope-Assisted Conservative Dentistry',
-      'Preservation of Natural Dentition',
-      'Diagnosis & Management of Complex Pulp Conditions',
-      'Biomimetic Restorations, Inlays & Onlays'
-    ],
-    qualificationsAndCertifications: [
-      'Master of Dental Surgery (MDS) – Conservative Dentistry & Endodontics',
-      'Consultant Endodontist at KIMS, Trivandrum',
-      'Advanced Endodontic Techniques & Rotary Instrumentation',
-      '13+ Years of Specialized Hospital & Private Clinical Practice'
-    ],
-    clinicalAffiliations: [
-      'Consultant Endodontist, KIMS, Trivandrum',
-      'Dental Council of India (DCI)',
-      'Indian Dental Association (IDA)',
-      'Indian Endodontic Society (IES)'
-    ],
-    treatedCasesCount: '10,000+',
-    quote: 'Our clinical philosophy focuses on precision, advanced endodontic techniques, preservation of natural teeth, and comfortable patient care for predictable, long-term outcomes.',
-    relatedServiceSlugs: [
-      'root-canal-conservative-dentistry',
-      'preventive-general-dentistry',
-      'cosmetic-aesthetic-dentistry',
-      'paediatric-preventive-dentistry',
-      'orthodontics-braces-aligners',
-      'dental-implants-laser-dentistry'
-    ]
-  },
-  {
     slug: 'dr-dixit-raj',
     name: 'Dr. Dixit Raj',
     qualifications: 'MDS – Periodontics',
@@ -221,6 +221,38 @@ export const doctorsData: DoctorData[] = [
     ]
   },
   {
+    slug: 'dr-devanarayan-potti',
+    name: 'Dr. Devanarayan Potti',
+    qualifications: 'MDS – Oral & Maxillofacial Surgery',
+    designation: 'Oral & Maxillofacial Surgeon',
+    experienceYears: '5+ Years',
+    image: '/images/dr3.png',
+    currentRole: 'Oral & Maxillofacial Surgery Specialist',
+    bio: [
+      'Dr. Devanarayan Potti is an MDS-qualified specialist in Oral and Maxillofacial Surgery.',
+      'His areas of specialisation include difficult dental extractions, impacted teeth management, and oral surgical procedures. His clinical focus includes managing complex surgical cases and providing appropriate treatment based on individual patient needs.'
+    ],
+    areasOfExpertise: [
+      'Difficult Dental Extractions',
+      'Impacted Tooth Management',
+      'Oral & Maxillofacial Surgery',
+      'Complex Dental Surgical Procedures'
+    ],
+    qualificationsAndCertifications: [
+      'Master of Dental Surgery (MDS) – Oral & Maxillofacial Surgery'
+    ],
+    clinicalAffiliations: [
+      'Glory Speciality Dental Care'
+    ],
+    treatedCasesCount: 'Not specified',
+    quote: 'Focused on managing complex dental extractions and oral surgical conditions with precision and patient-centred care.',
+    relatedServiceSlugs: [
+      'oral-minor-surgical-procedures',
+      'dental-implants-laser-dentistry',
+      'preventive-general-dentistry'
+    ]
+  },
+   {
     slug: 'dr-asha-k-s',
     name: 'Dr. Asha K S',
     qualifications: 'Qualification to be confirmed',
@@ -253,38 +285,5 @@ export const doctorsData: DoctorData[] = [
       'cosmetic-aesthetic-dentistry'
     ]
   },
-  {
-    slug: 'dr-devanarayan-potti',
-    name: 'Dr. Devanarayan Potti',
-    qualifications: 'MDS – Oral & Maxillofacial Surgery',
-    designation: 'Oral & Maxillofacial Surgeon',
-    experienceYears: '5+ Years',
-    image: '/images/dr3.png',
-    currentRole: 'Oral & Maxillofacial Surgery Specialist',
-    bio: [
-      'Dr. Devanarayan Potti is an MDS-qualified specialist in Oral and Maxillofacial Surgery.',
-      'His areas of specialisation include difficult dental extractions, impacted teeth management, and oral surgical procedures. His clinical focus includes managing complex surgical cases and providing appropriate treatment based on individual patient needs.'
-    ],
-    areasOfExpertise: [
-      'Difficult Dental Extractions',
-      'Impacted Tooth Management',
-      'Oral & Maxillofacial Surgery',
-      'Complex Dental Surgical Procedures'
-    ],
-    qualificationsAndCertifications: [
-      'Master of Dental Surgery (MDS) – Oral & Maxillofacial Surgery'
-    ],
-    clinicalAffiliations: [
-      'Glory Speciality Dental Care'
-    ],
-    treatedCasesCount: 'Not specified',
-    quote: 'Focused on managing complex dental extractions and oral surgical conditions with precision and patient-centred care.',
-    relatedServiceSlugs: [
-      'oral-minor-surgical-procedures',
-      'dental-implants-laser-dentistry',
-      'preventive-general-dentistry'
-    ]
-  },
-  
 
 ];
