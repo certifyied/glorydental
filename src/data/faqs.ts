@@ -35,13 +35,13 @@ export const faqsData: FAQItem[] = [
     category: 'Orthodontics & Aligners',
     featuredOnHome: true
   },
-  {
-    id: 'faq-5',
-    question: 'Do you offer payment plans, 0% EMI, and insurance assistance?',
-    answer: 'Yes. We offer 0% interest Equated Monthly Installment (EMI) payment facilities across 3, 6, 9, and 12-month durations in collaboration with leading banking and healthcare financing partners. While dental treatments in India are primarily out-of-pocket, we provide comprehensive itemized medical invoices, clinical notes, and diagnostic X-rays for fast reimbursement with corporate health insurers and private policy providers.',
-    category: 'Pricing & Financials',
-    featuredOnHome: true
-  },
+  // {
+  //   id: 'faq-5',
+  //   question: 'Do you offer payment plans, 0% EMI, and insurance assistance?',
+  //   answer: 'Yes. We offer 0% interest Equated Monthly Installment (EMI) payment facilities across 3, 6, 9, and 12-month durations in collaboration with leading banking and healthcare financing partners. While dental treatments in India are primarily out-of-pocket, we provide comprehensive itemized medical invoices, clinical notes, and diagnostic X-rays for fast reimbursement with corporate health insurers and private policy providers.',
+  //   category: 'Pricing & Financials',
+  //   featuredOnHome: true
+  // },
   {
     id: 'faq-6',
     question: 'Do you offer emergency dental care for acute pain or sports trauma?',
