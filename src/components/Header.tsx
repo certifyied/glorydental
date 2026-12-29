@@ -41,7 +41,7 @@ export default function Header({ onOpenBooking }: HeaderProps) {
     { label: 'Home', href: '/' },
     { label: 'About', href: '/about' },
     { label: 'Services', href: '/services', hasDropdown: true },
-    { label: 'Pricing', href: '/pricing' },
+    { label: 'Packages', href: '/pricing' },
     { label: 'Technology', href: '/technology' },
     { label: 'Specialists', href: '/specialists' },
     { label: 'Gallery', href: '/before-and-after' },

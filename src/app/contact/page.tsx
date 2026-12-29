@@ -206,9 +206,9 @@ export default function ContactPage() {
                   <strong className="block text-[#573011]">Clinical Address:</strong>
                   <address className="not-italic text-[#747B76] leading-relaxed">
                     Glory Speciality Dental Care<br />
-                    Saas Plaza, near Rammus Supermarket,<br />
-                    Pullanivila, Karyavattom,<br />
-                    Thiruvananthapuram, Kerala 695581, India
+                    Saas Plaza, near AL.Noor Supermarket,<br />
+                    Pullanivila, Kariavattom,<br />
+                    Trivandrum, Kerala 695581, India
                   </address>
                 </div>
               </div>
@@ -217,8 +217,8 @@ export default function ContactPage() {
                 <Phone className="w-5 h-5 text-[#573011] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-[#573011]">Telephone:</strong>
-                  <a href="tel:+919876543210" className="text-[#747B76] hover:text-[#573011]">
-                    +91 98765 43210
+                  <a href="tel:+918086387767" className="text-[#747B76] hover:text-[#573011]">
+                    +91 80863 87767
                   </a>
                 </div>
               </div>
@@ -227,8 +227,8 @@ export default function ContactPage() {
                 <Mail className="w-5 h-5 text-[#573011] shrink-0 mt-0.5" />
                 <div>
                   <strong className="block text-[#573011]">Email:</strong>
-                  <a href="mailto:care@glorydental.com" className="text-[#747B76] hover:text-[#573011]">
-                    care@glorydental.com
+                  <a href="mailto:glorysdc@gmail.com" className="text-[#747B76] hover:text-[#573011]">
+                    glorysdc@gmail.com
                   </a>
                 </div>
               </div>
@@ -238,12 +238,12 @@ export default function ContactPage() {
                 <div>
                   <strong className="block text-[#573011]">WhatsApp Concierge:</strong>
                   <a
-                    href="https://wa.me/919876543210"
+                    href="https://wa.me/918086387767"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#573011] font-semibold hover:underline"
                   >
-                    +91 98765 43210 (Direct Chat)
+                    +91 80863 87767 (Direct Chat)
                   </a>
                 </div>
               </div>
@@ -253,8 +253,8 @@ export default function ContactPage() {
                 <div className="text-xs">
                   <strong className="block text-[#573011]">Operating Hours:</strong>
                   <span className="text-[#573011] font-bold block">Strictly By Appointment Only</span>
-                  <span className="text-[#747B76]">Monday – Saturday: 9:00 AM – 8:00 PM</span><br />
-                  <span className="text-[#747B76]">Sunday: 10:00 AM – 2:00 PM</span>
+                  <span className="text-[#747B76]">Monday – Saturday: 10:00 AM – 7:00 PM</span><br />
+                  <span className="text-[#747B76]">Sunday: Holiday</span>
                 </div>
               </div>
             </div>

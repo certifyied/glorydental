@@ -9,7 +9,7 @@ export interface PriceItem {
 export interface TreatmentPackage {
   id: string;
   name: string;
-  startingPrice: string;
+  // startingPrice: string;
   description: string;
   badge?: string;
   inclusions: string[];
@@ -66,7 +66,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-preventive',
     name: 'Preventive Care Package',
-    startingPrice: 'Rs. 3,200',
+    // startingPrice: '',
     description: 'Comprehensive biannual wellness maintenance designed to prevent cavities and protect gum health.',
     badge: 'Most Popular',
     inclusions: [
@@ -81,7 +81,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-smile-makeover',
     name: 'Aesthetic Smile Makeover Package',
-    startingPrice: 'Rs. 58,000',
+    // startingPrice: 'Rs. 58,000',
     description: 'Bespoke anterior transformation combining Digital Smile Design, whitening, and custom ceramic artistry.',
     badge: 'Aesthetic Suite',
     inclusions: [
@@ -96,7 +96,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-orthodontic-aligner',
     name: 'Orthodontic / Aligner Package',
-    startingPrice: 'Rs. 75,000',
+    // startingPrice: 'Rs. 75,000',
     description: 'Full digital smile alignment with state-of-the-art Invisalign clear aligners or Damon aesthetic brackets.',
     badge: 'Discreet Correction',
     inclusions: [
@@ -111,7 +111,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-implant',
     name: 'Permanent Implant Package',
-    startingPrice: 'Rs. 39,500',
+    // startingPrice: 'Rs. 39,500',
     description: 'Turnkey tooth replacement with 3D CBCT guided surgery and custom screw-retained ceramic restoration.',
     badge: 'Permanent Solution',
     inclusions: [
@@ -126,7 +126,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-paediatric',
     name: 'Paediatric Growth & Care Package',
-    startingPrice: 'Rs. 2,800',
+    // startingPrice: 'Rs. 2,800',
     description: 'Gentle, engaging dental health assessment tailored specifically for your child’s developmental milestones.',
     badge: 'Gentle Care',
     inclusions: [
@@ -141,7 +141,7 @@ export const treatmentPackages: TreatmentPackage[] = [
   {
     id: 'package-family-annual',
     name: 'Family Annual Dental Health Plan',
-    startingPrice: 'Rs. 7,900',
+    // startingPrice: 'Rs. 7,900',
     description: 'Year-round oral care coverage for up to 4 family members with priority appointments and exclusive benefits.',
     badge: 'Family Value',
     inclusions: [

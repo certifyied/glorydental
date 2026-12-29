@@ -124,30 +124,30 @@ export default function Footer() {
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-amber-300 shrink-0 mt-1" />
                 <address className="not-italic text-xs leading-relaxed">
-                  Saas Plaza, near Rammus Supermarket,<br />
-                  Pullanivila, Karyavattom,<br />
-                  Thiruvananthapuram, Kerala 695581
+                  Saas Plaza, near AL.Noor Supermarket,<br />
+                  Pullanvilla, Kariavattom,<br />
+                  Trivandrum, Kerala 695581
                 </address>
               </div>
 
               <div className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-amber-300 shrink-0" />
                 <a href="tel:+919876543210" className="text-xs hover:text-white">
-                  +91 98765 43210
+                  +91 80863 87767
                 </a>
               </div>
 
               <div className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-amber-300 shrink-0" />
                 <a href="mailto:care@glorydental.com" className="text-xs hover:text-white">
-                  care@glorydental.com
+                  glorysdc@gmail.com
                 </a>
               </div>
 
               <div className="flex items-center gap-2.5">
                 <MessageSquare className="w-4 h-4 text-amber-300 shrink-0" />
                 <a 
-                  href="https://wa.me/919876543210" 
+                  href="https://wa.me/918086387767" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-xs text-amber-300 hover:underline font-medium"
@@ -161,8 +161,8 @@ export default function Footer() {
                   <Clock className="w-4 h-4 text-amber-300 shrink-0 mt-0.5" />
                   <div>
                     <span className="font-semibold text-white block">By Appointment Only:</span>
-                    <span>Mon – Sat: 9:00 AM – 8:00 PM</span><br />
-                    <span>Sunday: 10:00 AM – 2:00 PM</span>
+                    <span>Mon – Sat: 10:00 AM – 7:00 PM</span><br />
+                    <span>Sunday: Holiday</span>
                   </div>
                 </div>
               </div>

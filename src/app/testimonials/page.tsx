@@ -1,4 +1,3 @@
-
 'use client';
 
 import React, { useState } from 'react';
@@ -69,6 +68,7 @@ export default function TestimonialsPage() {
           <div className="space-y-5 min-w-0">
 
             {/* Video Section Heading */}
+
             <div className="flex items-center gap-2">
 
               <Play className="w-5 h-5 text-[#573011]" />
@@ -80,6 +80,7 @@ export default function TestimonialsPage() {
             </div>
 
             {/* Video Cards */}
+
             <div className="space-y-5">
 
               {videoTestimonials.map((video) => (
@@ -90,6 +91,7 @@ export default function TestimonialsPage() {
                 >
 
                   {/* Video Thumbnail */}
+
                   <button
                     type="button"
                     onClick={() => setActiveVideo(video)}
@@ -120,9 +122,11 @@ export default function TestimonialsPage() {
                     )}
 
                     {/* Image Gradient */}
+
                     <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-black/20" />
 
                     {/* Platform Badge */}
+
                     <div className="absolute top-4 left-4">
 
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/95 text-[#573011] text-[11px] font-bold">
@@ -148,6 +152,7 @@ export default function TestimonialsPage() {
                     </div>
 
                     {/* Play Button */}
+
                     <div className="absolute inset-0 flex items-center justify-center">
 
                       <div className="w-16 h-16 rounded-full bg-white/90 text-[#573011] flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform duration-300">
@@ -159,26 +164,21 @@ export default function TestimonialsPage() {
                     </div>
 
                     {/* Patient Name Overlay */}
+
                     <div className="absolute bottom-5 left-5 right-5 text-white">
 
                       <p className="text-[10px] uppercase tracking-[0.2em] font-semibold text-white/75 mb-2">
-
                         Patient Experience
-
                       </p>
 
                       <h4 className="font-heading text-xl font-bold">
-
                         {video.patientName}
-
                       </h4>
 
                       {video.treatment && (
 
                         <p className="mt-2 text-xs text-white/80 leading-relaxed">
-
                           {video.treatment}
-
                         </p>
 
                       )}
@@ -188,14 +188,13 @@ export default function TestimonialsPage() {
                   </button>
 
                   {/* Video Card Information */}
+
                   <div className="p-5 space-y-4">
 
                     {video.quoteSnippet && (
 
                       <p className="text-xs sm:text-sm text-[#343A36] italic leading-relaxed line-clamp-3">
-
                         &ldquo;{video.quoteSnippet}&rdquo;
-
                       </p>
 
                     )}
@@ -203,9 +202,7 @@ export default function TestimonialsPage() {
                     {video.doctorInCharge && (
 
                       <p className="text-[11px] text-[#747B76]">
-
                         Consultant: {video.doctorInCharge}
-
                       </p>
 
                     )}
@@ -263,6 +260,7 @@ export default function TestimonialsPage() {
           <div className="min-w-0 flex flex-col space-y-5">
 
             {/* Reviews Section Heading */}
+
             <div className="flex flex-wrap items-center justify-between gap-3">
 
               <div className="flex items-center gap-2">
@@ -270,25 +268,23 @@ export default function TestimonialsPage() {
                 <Quote className="w-5 h-5 text-[#573011]" />
 
                 <h3 className="font-heading text-xl font-bold text-[#573011]">
-
                   Written Patient Reviews
-
                 </h3>
 
               </div>
 
               <span className="text-[11px] font-semibold text-[#747B76]">
-
                 {textTestimonials.length} Patient Reviews
-
               </span>
 
             </div>
 
             {/* Reviews Main Container */}
+
             <div className="relative flex-1 min-w-0 overflow-hidden rounded-3xl border border-[#EAE2DB] bg-[#F8F8F5] py-8 sm:py-10 flex flex-col justify-center">
 
               {/* Decorative Heading */}
+
               <div className="px-6 sm:px-8 mb-8">
 
                 <Quote
@@ -297,22 +293,16 @@ export default function TestimonialsPage() {
                 />
 
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#A77A4B]">
-
                   Patient Experiences
-
                 </p>
 
                 <h4 className="font-heading text-2xl sm:text-3xl font-bold text-[#573011] mt-2">
-
                   Every Smile Has a Story.
-
                 </h4>
 
                 <p className="text-xs sm:text-sm text-[#747B76] mt-3 leading-relaxed max-w-md">
-
                   Discover the experiences shared by patients
                   who have visited Glory Speciality Dental Care.
-
                 </p>
 
               </div>
@@ -322,31 +312,35 @@ export default function TestimonialsPage() {
               {/* ===================================== */}
 
               <div
-                className="reviews-carousel relative w-full overflow-hidden"
+                className="glory-reviews-carousel relative w-full overflow-hidden"
                 tabIndex={0}
                 aria-label="Scrolling patient reviews. Focus to pause."
               >
 
                 {/* Left Gradient Fade */}
+
                 <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-5 sm:w-10 bg-gradient-to-r from-[#F8F8F5] to-transparent z-10" />
 
                 {/* Right Gradient Fade */}
+
                 <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-5 sm:w-10 bg-gradient-to-l from-[#F8F8F5] to-transparent z-10" />
 
                 {/* Moving Review Track */}
-                <div className="reviews-track flex w-max items-stretch">
+
+                <div className="glory-reviews-track flex w-max items-stretch">
 
                   {scrollingReviews.map((review, index) => (
 
                     <article
                       key={`${review.id}-${index}`}
                       aria-hidden={index >= textTestimonials.length}
-                      className="review-card w-[260px] sm:w-[290px] xl:w-[310px] shrink-0 bg-white border border-[#EAE2DB] rounded-2xl p-5 sm:p-6 shadow-subtle flex flex-col justify-between min-h-[280px]"
+                      className="glory-review-card w-[260px] sm:w-[290px] xl:w-[310px] shrink-0 bg-white border border-[#EAE2DB] rounded-2xl p-5 sm:p-6 shadow-subtle flex flex-col justify-between min-h-[280px]"
                     >
 
                       <div className="space-y-4">
 
                         {/* Star Rating */}
+
                         <div className="flex items-center justify-between gap-2">
 
                           <div
@@ -384,26 +378,28 @@ export default function TestimonialsPage() {
                         </div>
 
                         {/* Quote Icon */}
+
                         <Quote
                           strokeWidth={1.5}
                           className="w-7 h-7 text-[#573011]/25"
                         />
 
                         {/* Review Text */}
+
                         <p className="text-xs sm:text-sm text-[#343A36] italic leading-relaxed">
-
                           &ldquo;{review.review}&rdquo;
-
                         </p>
 
                       </div>
 
                       {/* Patient Details */}
+
                       <div className="mt-5 pt-4 border-t border-[#EAE2DB]">
 
                         <div className="flex items-center gap-3">
 
                           {/* Patient Initial */}
+
                           <div className="w-10 h-10 shrink-0 rounded-full bg-[#F5EDE6] flex items-center justify-center text-[#573011] font-heading font-bold text-sm">
 
                             {review.patientName.charAt(0)}
@@ -413,15 +409,11 @@ export default function TestimonialsPage() {
                           <div className="min-w-0">
 
                             <h5 className="text-xs font-bold text-[#573011]">
-
                               {review.patientName}
-
                             </h5>
 
                             <p className="text-[10px] text-[#747B76] mt-1">
-
                               {review.location}
-
                             </p>
 
                           </div>
@@ -431,9 +423,7 @@ export default function TestimonialsPage() {
                         {review.treatment && (
 
                           <p className="mt-3 text-[10px] font-medium text-[#A77A4B]">
-
                             {review.treatment}
-
                           </p>
 
                         )}
@@ -441,9 +431,7 @@ export default function TestimonialsPage() {
                         {review.date && (
 
                           <p className="mt-1 text-[10px] text-[#747B76]">
-
                             {review.date}
-
                           </p>
 
                         )}
@@ -459,6 +447,7 @@ export default function TestimonialsPage() {
               </div>
 
               {/* Bottom Carousel Information */}
+
               <div className="px-6 sm:px-8 mt-8 flex flex-wrap items-center justify-between gap-3">
 
                 <div className="flex items-center gap-2">
@@ -466,17 +455,13 @@ export default function TestimonialsPage() {
                   <span className="w-2 h-2 rounded-full bg-[#A77A4B]" />
 
                   <span className="text-[11px] text-[#747B76] font-medium">
-
                     Patient Feedback
-
                   </span>
 
                 </div>
 
                 <span className="text-[10px] text-[#747B76]">
-
                   Hover or focus to pause reviews
-
                 </span>
 
               </div>
@@ -496,16 +481,12 @@ export default function TestimonialsPage() {
       <div className="rounded-3xl bg-[#573011] text-white p-8 sm:p-12 text-center space-y-4">
 
         <h3 className="font-heading text-2xl sm:text-3xl font-extrabold text-white">
-
           Ready to Write Your Own Smile Story?
-
         </h3>
 
         <p className="text-xs sm:text-sm text-[#F5EDE6]/80 max-w-xl mx-auto leading-relaxed">
-
           Take the next step towards a healthier and more
           confident smile with our specialist dental care team.
-
         </p>
 
         <div className="pt-2">
@@ -534,53 +515,70 @@ export default function TestimonialsPage() {
       />
 
       {/* ===================================== */}
-      {/* INFINITE CAROUSEL ANIMATION CSS */}
+      {/* SLOW INFINITE CAROUSEL ANIMATION */}
       {/* ===================================== */}
 
       <style jsx>{`
 
-        .reviews-track {
-          animation: scrollReviews 45s linear infinite;
+        /* Desktop scrolling speed */
+
+        .glory-reviews-track {
+          animation-name: glorySlowReviewScroll !important;
+          animation-duration: 360s !important;
+          animation-timing-function: linear !important;
+          animation-iteration-count: infinite !important;
+          animation-direction: normal !important;
+          animation-play-state: running !important;
           will-change: transform;
         }
 
-        .review-card {
+        /* Review card spacing */
+
+        .glory-review-card {
           margin-right: 20px;
         }
 
-        .reviews-carousel:hover .reviews-track,
-        .reviews-carousel:focus-within .reviews-track {
-          animation-play-state: paused;
+        /* Pause animation on hover or keyboard focus */
+
+        .glory-reviews-carousel:hover .glory-reviews-track,
+        .glory-reviews-carousel:focus-within .glory-reviews-track {
+          animation-play-state: paused !important;
         }
 
-        @keyframes scrollReviews {
+        /* Seamless infinite horizontal animation */
 
-          from {
+        @keyframes glorySlowReviewScroll {
+
+          0% {
             transform: translateX(0);
           }
 
-          to {
+          100% {
             transform: translateX(-50%);
           }
 
         }
 
+        /* Mobile scrolling speed */
+
         @media (max-width: 640px) {
 
-          .reviews-track {
-            animation-duration: 40s;
+          .glory-reviews-track {
+            animation-duration: 320s !important;
           }
 
         }
 
+        /* Reduced motion accessibility */
+
         @media (prefers-reduced-motion: reduce) {
 
-          .reviews-track {
-            animation: none;
+          .glory-reviews-track {
+            animation: none !important;
             will-change: auto;
           }
 
-          .reviews-carousel {
+          .glory-reviews-carousel {
             overflow-x: auto;
           }
 

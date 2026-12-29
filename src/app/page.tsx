@@ -935,82 +935,149 @@ export default function HomePage() {
 
 </section>
 
-      {/* =========================================================================
-          CHARGES & PACKAGES PREVIEW
-          ========================================================================= */}
-      <section>
-        <div className="bg-[#F5EDE6]/60 rounded-3xl p-8 sm:p-12 border border-[#7A4820]/15">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
-            <div>
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#573011] block mb-1">
-                Transparent Pricing
-              </span>
-              <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#573011]">
-                Transparent Pricing, No Surprises
-              </h2>
-              <p className="text-sm text-[#747B76] max-w-xl mt-2">
-                We believe in ethical, upfront cost communication. Every patient receives an itemized proposal with clear inclusions and zero hidden fees.
+     {/* =========================================================
+    DENTAL CARE PACKAGES PREVIEW
+    ========================================================= */}
+
+<section id="packages" className="scroll-mt-28">
+
+  <div className="bg-[#F5EDE6]/60 rounded-3xl p-8 sm:p-12 border border-[#7A4820]/15">
+
+    {/* Section Header */}
+
+    <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+
+      <div>
+
+        <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#573011] block mb-1">
+          DENTAL CARE PACKAGES
+        </span>
+
+        <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#573011]">
+          Personalised Dental Care Packages
+        </h2>
+
+        <p className="text-sm text-[#747B76] max-w-xl mt-2 leading-relaxed">
+          Explore our comprehensive dental care packages,
+          thoughtfully designed around your individual oral
+          health needs, comfort and long-term smile goals.
+        </p>
+
+      </div>
+
+      <Link
+        href="/packages"
+        className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#573011] text-white text-xs sm:text-sm font-semibold hover:opacity-90 transition-all"
+      >
+        <span>Explore All Packages</span>
+        <ArrowRight className="w-4 h-4" />
+      </Link>
+
+    </div>
+
+    {/* Package Cards */}
+
+    {treatmentPackages.length > 0 && (
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        {treatmentPackages.slice(0, 3).map((pkg) => (
+
+          <article
+            key={pkg.id}
+            className="rounded-3xl bg-white border border-[#EAE2DB] shadow-subtle p-6 sm:p-8 flex flex-col justify-between hover:shadow-card hover:border-[#573011]/40 hover:-translate-y-1 transition-all duration-300"
+          >
+
+            <div className="space-y-4">
+
+              {/* Package Badge */}
+
+              <div className="flex items-center justify-between gap-2">
+
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#573011] bg-[#F5EDE6] px-3 py-1 rounded-full">
+                  {pkg.badge}
+                </span>
+
+              </div>
+
+              {/* Package Name */}
+
+              <h4 className="font-heading text-lg font-bold text-[#573011]">
+                {pkg.name}
+              </h4>
+
+              {/* Package Description */}
+
+              <p className="text-xs sm:text-sm text-[#747B76] leading-relaxed">
+                {pkg.description}
               </p>
+
+              {/* Package Inclusions */}
+
+              <div className="pt-4 border-t border-[#EAE2DB] space-y-3">
+
+                <h5 className="text-xs font-bold text-[#573011]">
+                  What's Included
+                </h5>
+
+                <ul className="space-y-2 text-xs text-[#343A36]">
+
+                  {pkg.inclusions.slice(0, 3).map((inc, i) => (
+
+                    <li
+                      key={i}
+                      className="flex items-start gap-2"
+                    >
+
+                      <CheckCircle2 className="w-4 h-4 text-[#573011] shrink-0 mt-0.5" />
+
+                      <span>{inc}</span>
+
+                    </li>
+
+                  ))}
+
+                </ul>
+
+              </div>
+
             </div>
 
-            <a
-              href="/pricing"
-              className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#573011] text-white text-xs sm:text-sm font-semibold hover:bg-[#573011] transition-colors"
-            >
-              <span>See Full Price List (22 Procedures)</span>
-              <ArrowRight className="w-4 h-4" />
-            </a>
-          </div>
+            {/* Package Actions */}
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {treatmentPackages.slice(0, 3).map((pkg) => (
-              <div
-                key={pkg.id}
-                className="rounded-3xl bg-white border border-[#EAE2DB] shadow-subtle p-6 flex flex-col justify-between"
+            <div className="pt-6 space-y-3">
+
+              <button
+                type="button"
+                onClick={() =>
+                  openBooking(undefined, pkg.name)
+                }
+                className="w-full py-3 rounded-full bg-[#573011] hover:opacity-90 text-white text-xs font-bold shadow-subtle transition-all duration-300"
               >
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-[#573011] bg-[#F5EDE6] px-2.5 py-0.5 rounded-full">
-                      {pkg.badge}
-                    </span>
-                    <span className="text-sm font-extrabold text-[#573011]">
-                      From {pkg.startingPrice}
-                    </span>
-                  </div>
+                Enquire About Package
+              </button>
 
-                  <h4 className="font-heading text-lg font-bold text-[#573011]">
-                    {pkg.name}
-                  </h4>
+              <Link
+                href="/packages"
+                className="w-full py-2.5 rounded-full bg-[#F8F8F5] hover:bg-[#F5EDE6] text-[#573011] text-xs font-semibold flex items-center justify-center gap-1 transition-colors"
+              >
+                <span>View Package Details</span>
+                <ChevronRight className="w-3.5 h-3.5" />
+              </Link>
 
-                  <p className="text-xs text-[#747B76] leading-relaxed">
-                    {pkg.description}
-                  </p>
+            </div>
 
-                  <ul className="space-y-2 text-xs text-[#343A36] pt-2 border-t border-[#EAE2DB]">
-                    {pkg.inclusions.slice(0, 3).map((inc, i) => (
-                      <li key={i} className="flex items-start gap-2">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#573011] shrink-0 mt-0.5" />
-                        <span>{inc}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+          </article>
 
-                <div className="pt-6">
-                  <a
-                    href="/pricing"
-                    className="w-full py-2.5 rounded-full bg-[#F8F8F5] hover:bg-[#F5EDE6] text-[#573011] text-xs font-semibold flex items-center justify-center gap-1 transition-colors"
-                  >
-                    <span>View Package Details</span>
-                    <ChevronRight className="w-3.5 h-3.5" />
-                  </a>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+        ))}
 
+      </div>
+
+    )}
+
+  </div>
+
+</section>
       {/* =========================================================================
           THE GLORY EXPERIENCE (4-Step Journey)
           ========================================================================= */}
@@ -1030,10 +1097,10 @@ export default function HomePage() {
                 desc: 'Digital 3D intraoral scan, ultra-low radiation X-rays, and unhurried consultation with your specialist.',
               },
               {
-                step: '02',
-                title: 'Personalised Treatment Plan',
-                desc: 'Clear, itemized proposal detailing procedure alternatives, expected visits, and upfront transparent pricing.',
-              },
+  step: '02',
+  title: 'Personalised Treatment Plan',
+  desc: 'A customised treatment plan outlining suitable dental care packages, treatment inclusions, available alternatives and expected visits.',
+},
               {
                 step: '03',
                 title: 'Comfort-First Treatment',
