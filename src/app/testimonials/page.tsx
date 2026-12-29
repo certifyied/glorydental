@@ -524,7 +524,7 @@ export default function TestimonialsPage() {
 
         .glory-reviews-track {
           animation-name: glorySlowReviewScroll !important;
-          animation-duration: 360s !important;
+          animation-duration: 60s !important;
           animation-timing-function: linear !important;
           animation-iteration-count: infinite !important;
           animation-direction: normal !important;

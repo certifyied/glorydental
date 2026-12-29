@@ -37,12 +37,12 @@ export const interiorAndTeamPhotos: GalleryPhoto[] = [
     category: 'Interior',
     caption: "Glory's Play Villa — Paediatric Play Area",
   },
-  {
-    src: '/images/gallery/interior/cbct-opg-suite.jpg',
-    alt: 'NewTom 3D CBCT & Digital OPG Suite',
-    category: 'Interior',
-    caption: 'NewTom 3D CBCT & Digital Imaging Suite',
-  },
+ {
+  src: '/images/gallery/interior/cbct-opg-suite.jpg',
+  alt: 'Advanced Digital OPG Dental X-Ray Machine at Glory Speciality Dental Care',
+  category: 'Interior',
+  caption: 'Advanced Digital OPG – Panoramic Dental Imaging',
+},
   {
     src: '/images/gallery/interior/class-b-autoclave.jpg',
     alt: 'Class B Autoclave Sterilization Room',

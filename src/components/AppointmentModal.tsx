@@ -170,7 +170,7 @@ export default function AppointmentModal({
                   No-obligation consultation
                 </span>
                 <a
-                  href="https://wa.me/919876543210"
+                  href="https://wa.me/918086387767"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-[#573011] hover:underline font-medium flex items-center gap-1"

@@ -215,7 +215,7 @@ export default function HomePage() {
             <div className="rounded-[28px] p-1 border-2 border-[#573011] bg-white shadow-card overflow-hidden max-w-[420px] w-full">
               <div className="rounded-[22px] overflow-hidden aspect-[4/3] sm:aspect-[1.35/1] bg-[#F5EDE6]">
                 <img
-                  src="/images/hero-clinic-fullscreen.jpg"  
+                  src="/images/gallery/interior/operatory-suite-2.jpg"  
                   alt="Dr. Jithu Joseph, MDS - Consultant Endodontist at Glory Speciality Dental Care"
                   className="w-full h-full object-cover object-top"
                 />
@@ -892,46 +892,45 @@ export default function HomePage() {
 
   <style jsx global>{`
 
-    @keyframes gloryReviewScroll {
-
-      from {
-        transform: translateX(0);
-      }
-
-      to {
-        transform: translateX(-50%);
-      }
-
+  @keyframes gloryReviewScroll {
+    from {
+      transform: translate3d(0, 0, 0);
     }
+
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .glory-review-track {
+    animation: gloryReviewScroll 60s linear infinite;
+    will-change: transform;
+  }
+
+  .glory-review-carousel:hover .glory-review-track,
+  .glory-review-carousel:focus-within .glory-review-track {
+    animation-play-state: paused;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
 
     .glory-review-track {
-      animation: gloryReviewScroll 15s linear infinite;
-      will-change: transform;
+      animation: none;
+      transform: none;
+      will-change: auto;
     }
 
-    .glory-review-carousel:hover .glory-review-track,
-    .glory-review-carousel:focus-within .glory-review-track {
-      animation-play-state: paused;
+    .glory-review-carousel {
+      overflow-x: auto;
     }
 
-    @media (prefers-reduced-motion: reduce) {
-
-      .glory-review-track {
-        animation: none;
-        will-change: auto;
-      }
-
-      .glory-review-carousel {
-        overflow-x: auto;
-      }
-
-      .glory-review-track > div[aria-hidden="true"] {
-        display: none;
-      }
-
+    .glory-review-track > div[aria-hidden="true"] {
+      display: none;
     }
 
-  `}</style>
+  }
+
+`}</style>
 
 </section>
 
@@ -1344,11 +1343,11 @@ export default function HomePage() {
               <div className="pt-4 space-y-2 text-xs text-[#F5EDE6]/80">
                 <div className="flex items-center gap-2">
                   <Phone className="w-4 h-4 text-amber-300" />
-                  <span>Direct Line: +91 98765 43210</span>
+                  <span>Direct Line: +91 80863 87767</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <MessageSquare className="w-4 h-4 text-amber-300" />
-                  <span>WhatsApp Concierge: +91 98765 43210</span>
+                  <span>WhatsApp Concierge: +91 80863 87767</span>
                 </div>
               </div>
             </div>
