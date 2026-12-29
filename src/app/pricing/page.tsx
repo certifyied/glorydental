@@ -38,10 +38,10 @@ export default function PackagesPage() {
 
       <div className="text-center max-w-3xl mx-auto space-y-4 animate-text-in">
 
-        <SectionHeading
+        {/* <SectionHeading
           title="Personalised Dental Care Packages"
           subtitle="Discover comprehensive dental care options designed around your individual oral health needs, comfort and long-term smile goals."
-        />
+        /> */}
 
       </div>
 

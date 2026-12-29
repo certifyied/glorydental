@@ -965,7 +965,7 @@ export default function HomePage() {
       </div>
 
       <Link
-        href="/packages"
+        href="/pricing"
         className="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#573011] text-white text-xs sm:text-sm font-semibold hover:opacity-90 transition-all"
       >
         <span>Explore All Packages</span>
